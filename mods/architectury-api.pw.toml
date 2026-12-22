@@ -1,13 +1,13 @@
 name = "Architectury API"
-filename = "architectury-fabric-22.0.5.jar"
+filename = "architectury-fabric-23.2.3.jar"
 side = "both"
 
 [download]
-url = "https://cdn.modrinth.com/data/lhGA9TYQ/versions/1pMaB6So/architectury-fabric-22.0.5.jar"
+url = "https://cdn.modrinth.com/data/lhGA9TYQ/versions/EmS8mkF6/architectury-fabric-23.2.3.jar"
 hash-format = "sha512"
-hash = "14c61af2088b80b465f06edd3b3005038fa5be1c95a2161ce712c8da408a358038b7cd7ae4acf3198f6d47c693e4fdf65d646dac7e124f7cdd7f32bbc0dcd0ce"
+hash = "b26ddecd841f00bf699aa14b99611b10b45980074c8e002d6b79c050521429d017ad38511d7b3176ba00246cb4265ffc81b7817a7b6fa4324af6f452897ccf7c"
 
 [update]
 [update.modrinth]
 mod-id = "lhGA9TYQ"
-version = "1pMaB6So"
+version = "EmS8mkF6"

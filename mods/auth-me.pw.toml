@@ -1,13 +1,13 @@
 name = "Auth Me"
-filename = "authme-fabric-9.3.0+26.3.jar"
+filename = "authme-fabric-9.3.0+26.4.jar"
 side = "client"
 
 [download]
-url = "https://cdn.modrinth.com/data/yjgIrBjZ/versions/IruchRZE/authme-fabric-9.3.0%2B26.3.jar"
+url = "https://cdn.modrinth.com/data/yjgIrBjZ/versions/mEVu3Peo/authme-fabric-9.3.0%2B26.4.jar"
 hash-format = "sha512"
-hash = "7ea8fdf1ff5bbf64cf5de0f2bc9d2ef0d7b2fdece230afd1389fc79c0460e227ea26f70daa31744b28da85e69c1a1827659c6363280e582aa5e76442d5ce220c"
+hash = "d2c2aabd86fca663d0af4c87489b3a9fe5f1c08d0ce65bf2b76f5c22613e892d0014251b8771fe6b4847b22916c172786e2a0187693f7feaada0a36ab0098d4a"
 
 [update]
 [update.modrinth]
 mod-id = "yjgIrBjZ"
-version = "IruchRZE"
+version = "mEVu3Peo"

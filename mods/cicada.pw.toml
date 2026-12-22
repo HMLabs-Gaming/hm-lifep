@@ -1,13 +1,13 @@
 name = "CICADA"
-filename = "cicada-lib-0.15.3+26.3.jar"
+filename = "cicada-lib-0.15.4+26.4.1.jar"
 side = "both"
 
 [download]
-url = "https://cdn.modrinth.com/data/IwCkru1D/versions/f5sDzSl6/cicada-lib-0.15.3%2B26.3.jar"
+url = "https://cdn.modrinth.com/data/IwCkru1D/versions/EkSNXhIQ/cicada-lib-0.15.4%2B26.4.1.jar"
 hash-format = "sha512"
-hash = "1f716880dbadc48bf48eab069ea892b34bc2bb630160658fa48e5e2348716dd0c2966d1a4e9d1221d2b325a0f55942a3328a4f23f2f2f729eed2cc682e7c9462"
+hash = "c224d074110110e29b5b0b5f992f6df90e7e3864ad97d9dc209c119cd35525eb53680a5f4bffafc3760091c187fc06b266dfae84951259a77d612b146d4cfd5c"
 
 [update]
 [update.modrinth]
 mod-id = "IwCkru1D"
-version = "f5sDzSl6"
+version = "EkSNXhIQ"
