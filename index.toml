@@ -1,6 +1,18 @@
 hash-format = "sha256"
 
 [[files]]
+file = ".github/ISSUE_TEMPLATE/bug-report.yml"
+hash = "52c729851137e0dd79392c0e214db9f4b30ea5a8e259497015c537c83dcc1402"
+
+[[files]]
+file = ".github/ISSUE_TEMPLATE/config.yml"
+hash = "9a0db6a38227d6862858bd83044052c61f4760bdfab939395ebe0e8ac65fe213"
+
+[[files]]
+file = ".github/ISSUE_TEMPLATE/feature-request.yml"
+hash = "dff6f827bf6f3ffe4a6708d9bcde618386ca6abb33f53bd9b9e3c8d55aea61cb"
+
+[[files]]
 file = ".github/workflows/ci.yml"
 hash = "2af3a9f68f33c37e58989a74a7d78853bf33318d1b2e74195728032717c03954"
 
@@ -41,7 +53,7 @@ metafile = true
 
 [[files]]
 file = "mods/architectury-api.pw.toml"
-hash = "537edd69daed92570b99b70bc5b75e93a9af7e72c902936b750291dc8b83495e"
+hash = "06de7d72eb02a4eaeb8cb34ebf6b8f9a6af482320aa6b79f6e09025988c97089"
 metafile = true
 
 [[files]]
@@ -61,7 +73,7 @@ metafile = true
 
 [[files]]
 file = "mods/better-advancements.pw.toml"
-hash = "51f9f33fa0e7e2e8f27a5674d794b8b230f1db589d783b688660e62f76e9bdaf"
+hash = "510a32fd76007a66a4c84d568957150ca194475bef08e4dbe80d87ae25a0096f"
 metafile = true
 
 [[files]]
@@ -81,7 +93,7 @@ metafile = true
 
 [[files]]
 file = "mods/c2me-fabric.pw.toml"
-hash = "bd00203527ba6b9da75423e11ad78566989b6ef910791946973df8ddb3f594dd"
+hash = "48f3e8891f2e4144ae1e3f14b663100f76fde9c0570f77f352d1974bc2aa59be"
 metafile = true
 
 [[files]]
@@ -121,7 +133,7 @@ metafile = true
 
 [[files]]
 file = "mods/controlling.pw.toml"
-hash = "b8f9beb57a5567a8a00e4ae8cd65771782d860c0e7b49ec53dd35259c245aa5c"
+hash = "472743ec60998cd7d13f2fad15bcb9666aa5adef139e3345c905f039fdbcc620"
 metafile = true
 
 [[files]]
@@ -201,7 +213,7 @@ metafile = true
 
 [[files]]
 file = "mods/iris.pw.toml"
-hash = "b347d33f8862defad81f15b01f394a22a9be07b58fa17589919e7f22f6cd0953"
+hash = "6111cc8a8cd9eb29f54bbdd81fa2c1ca9c7c2b6816e3936413a8efc822a312ca"
 metafile = true
 
 [[files]]
@@ -286,7 +298,7 @@ metafile = true
 
 [[files]]
 file = "mods/searchables.pw.toml"
-hash = "0b7473f1c28d641cb36c5947f26f3bba45dade0efb7d7520a91cef3be89d3612"
+hash = "714f298bed24682a35bab14cb7c885711d83f01547f19a864b92410695217a7e"
 metafile = true
 
 [[files]]
@@ -296,12 +308,12 @@ metafile = true
 
 [[files]]
 file = "mods/simple-voice-chat.pw.toml"
-hash = "84b93e9946c9fc7e32dbb3434b56c30542a13ae21eb44a11a67cd428080c78ab"
+hash = "f28d04fb47f15af9fc3c13fc2637599b4faaf4b5a871c4c96194377c32d60128"
 metafile = true
 
 [[files]]
 file = "mods/sodium-extra.pw.toml"
-hash = "e451730478cd6fe2aa082683304c938b861d6bc2f1103991d0a976cb6662af69"
+hash = "55a588626ed951aab90a12bf2683ba169d29d7fe6790aab74ce16407346cf1e3"
 metafile = true
 
 [[files]]
@@ -331,12 +343,12 @@ metafile = true
 
 [[files]]
 file = "mods/viafabricplus.pw.toml"
-hash = "316254269ba796b242e38e49ff53aa43362fda7ee4ae439aac27566f2efe731b"
+hash = "bd7ebf69ee135069a78b09dca9c1c9314a589b3bee9b7059eabc9620253497fa"
 metafile = true
 
 [[files]]
 file = "mods/vmp-fabric.pw.toml"
-hash = "43517fa4cf7211279a7228cd3d3d58c72f108e68fbc51a94360efc6aec1a08c9"
+hash = "32881ce6241899d0efa41e6003f055d30cf47299174abb161c21da3ca2127502"
 metafile = true
 
 [[files]]
@@ -365,6 +377,11 @@ hash = "7dfd5aa00203788fa3bd3b50dd5b4f464563278c3e9731f6e33183f1b05da574"
 metafile = true
 
 [[files]]
+file = "resourcepacks/clear-lava-and-water.pw.toml"
+hash = "b92172320beb0cc7d649704a12bd23e5dbe6bf782e569693e141a2040c5cb19a"
+metafile = true
+
+[[files]]
 file = "resourcepacks/js-green-ancient-debris-ore.pw.toml"
 hash = "c8a8f7a4c291ec3697d107d4f38499eb34d502f929b5a80f767f6f7e0c48c3c7"
 metafile = true
@@ -382,6 +399,11 @@ metafile = true
 [[files]]
 file = "resourcepacks/js-green-redstone-ore.pw.toml"
 hash = "1bd2bb7cac94cb957165fe07444f5ca00bda3d0a3b3a83f67ff14d9d0a7ee032"
+metafile = true
+
+[[files]]
+file = "resourcepacks/low-on-fire.pw.toml"
+hash = "0ce41000cbbb72e9c03ae3738500aae1056f1102ddc4e5a46784ec18cabf6ca7"
 metafile = true
 
 [[files]]

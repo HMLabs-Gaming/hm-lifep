@@ -1,0 +1,13 @@
+name = "Clear Lava and Water"
+filename = "CLaW v.1.2 26.4.zip"
+side = "client"
+
+[download]
+url = "https://cdn.modrinth.com/data/MdzUEeJ6/versions/WuUEmmaf/CLaW%20v.1.2%2026.4.zip"
+hash-format = "sha512"
+hash = "7c2934d0db74ace1542caa2285ff129a3db3fbeadfe82dc2ed9b454b6a8fc16b6c8e87d6c089ed20d8c990fead5477da1eef12fadd5fd7e7e7f98d0ac5f19b1e"
+
+[update]
+[update.modrinth]
+mod-id = "MdzUEeJ6"
+version = "WuUEmmaf"

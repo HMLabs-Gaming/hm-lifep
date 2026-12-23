@@ -1,13 +1,13 @@
 name = "HM Life+"
 author = "henrymmey"
-version = "26.4-1.0.0"
+version = "26.4.1-1.0.0"
 pack-format = "packwiz:1.1.0"
 
 [index]
 file = "index.toml"
 hash-format = "sha256"
-hash = "086fc4e9a160ead1ad27368d18bce2aa448406ed61e1e0bf82426ded320deb00"
+hash = "c3510f791f37271c41542166e465e95412739dbc216f0d67fb0f1f55b0cb5857"
 
 [versions]
 fabric = "0.20.1"
-minecraft = "26.4"
+minecraft = "26.4.1"

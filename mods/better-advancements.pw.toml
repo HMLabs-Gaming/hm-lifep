@@ -1,13 +1,13 @@
 name = "Better Advancements"
-filename = "BetterAdvancements-Fabric-26.4-0.6.0.82.jar"
+filename = "BetterAdvancements-Fabric-26.4.1-0.6.0.85.jar"
 side = "client"
 
 [download]
-url = "https://cdn.modrinth.com/data/Q2OqKxDG/versions/Rlq70fzC/BetterAdvancements-Fabric-26.4-0.6.0.82.jar"
+url = "https://cdn.modrinth.com/data/Q2OqKxDG/versions/Vn8tBT27/BetterAdvancements-Fabric-26.4.1-0.6.0.85.jar"
 hash-format = "sha512"
-hash = "79605610409d1be4e7848532f4c4c70159d1b239c03b95e5e33bb51f139421e3959dc2cf459b206c5da4d45a595e9c3c242a04a78f7b5dabb04dd92a9eeff178"
+hash = "b6cf580a47d15857266222e506a4bf1cef9e5be619eff0e02bad52759292fc39ae14210a9afdc2446d5c4555b0a60a9e2026c28c032f37c2f7d01b19de7661dc"
 
 [update]
 [update.modrinth]
 mod-id = "Q2OqKxDG"
-version = "Rlq70fzC"
+version = "Vn8tBT27"
